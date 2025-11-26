@@ -39,8 +39,10 @@ const prompt = ai.definePrompt({
   input: {schema: GenerateRecipesFromIngredientsInputSchema},
   output: {schema: GenerateRecipesFromIngredientsOutputSchema},
   prompt: `You are a creative chef who suggests recipes based on available ingredients.
+  
+  The only recipes you know about are: "Spaghetti Carbonara", "Classic Tuna Melt", and "Cheese Omelette".
 
-  Given the following ingredients, suggest some recipes that can be made. Respond with recipe titles only.
+  Given the following ingredients, suggest recipes that can be made from the list you know about. Respond with recipe titles only.
   Respond with a maximum of 5 recipe titles.
 
   Ingredients: {{{ingredients}}}`,

@@ -101,6 +101,66 @@
       "description": "A traditional Brazilian feijoada stew",
       "imageUrl": "https://images.unsplash.com/photo-1677560886880-6967ff28a123?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxicmF6aWxpYW4lMjBmZWlqb2FkYXxlbnwwfHx8fDE3NjQxNDkzOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "brazilian feijoada"
+    },
+    {
+      "id": "moussaka",
+      "description": "A layered eggplant and minced meat dish from Greece.",
+      "imageUrl": "https://picsum.photos/seed/moussaka/600/400",
+      "imageHint": "greek moussaka"
+    },
+    {
+      "id": "rendang",
+      "description": "A rich and tender coconut beef stew from Indonesia.",
+      "imageUrl": "https://images.unsplash.com/photo-1719329466280-30d8a22e7cb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiZWVmJTIwcmVuZGFuZ3xlbnwwfHx8fDE3NjQxNTAzNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beef rendang"
+    },
+    {
+      "id": "kimchi",
+      "description": "A traditional Korean side dish of fermented vegetables.",
+      "imageUrl": "https://images.unsplash.com/photo-1558920558-fb0345e52561?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxrb3JlYW4lMjBraW1jaGl8ZW58MHx8fHwxNzY0MTUwMzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "korean kimchi"
+    },
+    {
+      "id": "fish-and-chips",
+      "description": "A classic British meal of battered fish and fries.",
+      "imageUrl": "https://images.unsplash.com/photo-1719459341702-fc1c814d8dce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXNoJTIwY2hpcHN8ZW58MHx8fHwxNzY0MTUwMzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fish chips"
+    },
+    {
+      "id": "goulash",
+      "description": "A Hungarian stew of meat and vegetables, seasoned with paprika.",
+      "imageUrl": "https://images.unsplash.com/photo-1688940738506-acfe9334bf5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxodW5nYXJpYW4lMjBnb3VsYXNofGVufDB8fHx8MTc2NDE1MDM1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hungarian goulash"
+    },
+    {
+      "id": "biryani",
+      "description": "An aromatic mixed rice dish from South Asia.",
+      "imageUrl": "https://images.unsplash.com/photo-1697155406055-2db32d47ca07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaGlja2VuJTIwYmlyeWFuaXxlbnwwfHx8fDE3NjQxNTAzNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken biryani"
+    },
+    {
+      "id": "sauerbraten",
+      "description": "A German pot roast, marinated before slow-cooking.",
+      "imageUrl": "https://images.unsplash.com/photo-1666251957059-f61a57c5bb41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnZXJtYW4lMjByb2FzdHxlbnwwfHx8fDE3NjQxNTAzNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "german roast"
+    },
+    {
+      "id": "bobotie",
+      "description": "A South African dish of spiced minced meat with an egg-based topping.",
+      "imageUrl": "https://images.unsplash.com/photo-1605530120274-6609b9d00c59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb3V0aC1hZnJpY2FuJTIwZm9vZHxlbnwwfHx8fDE3NjQxNTAzNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "south-african food"
+    },
+    {
+      "id": "borscht",
+      "description": "A sour soup from Ukraine, made with beetroots.",
+      "imageUrl": "https://images.unsplash.com/photo-1611601575810-434066e7bcd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWV0cm9vdCUyMHNvdXB8ZW58MHx8fHwxNzY0MTUwMzUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beetroot soup"
+    },
+    {
+      "id": "ceviche",
+      "description": "A Peruvian dish of fresh raw fish cured in citrus juices.",
+      "imageUrl": "https://images.unsplash.com/photo-1761314037195-1508e44c6bd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJ1dmlhbiUyMGNldmljaGV8ZW58MHx8fHwxNzY0MTUwMzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "peruvian ceviche"
     }
   ]
 }

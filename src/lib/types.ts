@@ -10,3 +10,11 @@ export type Recipe = {
   servings: string;
   nutritionalInfo: string;
 };
+
+export type Dish = {
+  id: string;
+  name: string;
+  country: string;
+  description: string;
+  image: string;
+};

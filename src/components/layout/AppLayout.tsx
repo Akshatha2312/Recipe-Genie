@@ -12,7 +12,7 @@ import {
   SidebarProvider,
 } from '@/components/ui/sidebar';
 import Link from 'next/link';
-import { Bookmark, ChefHat, Home as HomeIcon } from 'lucide-react';
+import { Bookmark, ChefHat, Home as HomeIcon, Globe } from 'lucide-react';
 import { Header } from './Header';
 import { usePathname } from 'next/navigation';
 
@@ -48,6 +48,18 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
                 <Link href="/">
                   <HomeIcon />
                   <span className="group-data-[collapsible=icon]:hidden">Home</span>
+                </Link>
+              </SidebarMenuButton>
+            </SidebarMenuItem>
+            <SidebarMenuItem>
+              <SidebarMenuButton
+                asChild
+                isActive={isActive('/world-dishes')}
+                tooltip={{ children: 'World Dishes' }}
+              >
+                <Link href="/world-dishes">
+                  <Globe />
+                  <span className="group-data-[collapsible=icon]:hidden">World Dishes</span>
                 </Link>
               </SidebarMenuButton>
             </SidebarMenuItem>

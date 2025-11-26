@@ -41,6 +41,66 @@
       "description": "An empty plate on a table",
       "imageUrl": "https://images.unsplash.com/photo-1670938904389-5a7b7ac1394d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMHBsYXRlfGVufDB8fHx8MTc2NDE0ODkzMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "empty plate"
+    },
+    {
+      "id": "sushi",
+      "description": "A colorful assortment of sushi rolls and nigiri",
+      "imageUrl": "https://images.unsplash.com/photo-1736885978380-8d7d9f7d7880?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdXNoaSUyMHBsYXR0ZXJ8ZW58MHx8fHwxNzY0MTQ4MTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi platter"
+    },
+    {
+      "id": "paella",
+      "description": "A large pan of paella with seafood and vegetables",
+      "imageUrl": "https://images.unsplash.com/photo-1604543519952-12b7038886c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzZWFmb29kJTIwcGFlbGxhfGVufDB8fHx8MTc2NDE0OTM5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "seafood paella"
+    },
+    {
+      "id": "pizza-margherita",
+      "description": "A classic Pizza Margherita with fresh basil",
+      "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzY0MTMzNjM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "pad-thai",
+      "description": "A delicious plate of Pad Thai with shrimp and lime",
+      "imageUrl": "https://images.unsplash.com/photo-1707546944460-dda9069b9c1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwYWQlMjB0aGFpfGVufDB8fHx8MTc2NDA5MjY0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pad thai"
+    },
+    {
+      "id": "tacos-al-pastor",
+      "description": "Tacos al pastor with pineapple and cilantro",
+      "imageUrl": "https://images.unsplash.com/photo-1613409385222-3d0decb6742a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbCUyMHBhc3RvciUyMHRhY29zfGVufDB8fHx8MTc2NDE0OTM5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "al pastor tacos"
+    },
+    {
+      "id": "croissant",
+      "description": "A golden, flaky croissant on a plate",
+      "imageUrl": "https://images.unsplash.com/photo-1498099916438-d96f52d0c7ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmcmVuY2glMjBjcm9pc3NhbnR8ZW58MHx8fHwxNzY0MTQ5Mzk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "french croissant"
+    },
+    {
+      "id": "butter-chicken",
+      "description": "A rich and creamy bowl of butter chicken with naan bread",
+      "imageUrl": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidXR0ZXIlMjBjaGlja2VufGVufDB8fHx8MTc2NDE0OTM5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "butter chicken"
+    },
+    {
+      "id": "pho",
+      "description": "A steaming bowl of Vietnamese pho noodle soup",
+      "imageUrl": "https://images.unsplash.com/photo-1577859623802-b5e3ca51f885?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwaG8lMjBzb3VwfGVufDB8fHx8MTc2NDE0OTM5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pho soup"
+    },
+    {
+      "id": "hamburger",
+      "description": "A juicy hamburger with fries",
+      "imageUrl": "https://images.unsplash.com/photo-1586540480250-e3a0717298b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGVlc2VidXJnZXIlMjBmcmllc3xlbnwwfHx8fDE3NjQwNzY3NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cheeseburger fries"
+    },
+    {
+      "id": "feijoada",
+      "description": "A traditional Brazilian feijoada stew",
+      "imageUrl": "https://images.unsplash.com/photo-1677560886880-6967ff28a123?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxicmF6aWxpYW4lMjBmZWlqb2FkYXxlbnwwfHx8fDE3NjQxNDkzOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "brazilian feijoada"
     }
   ]
 }

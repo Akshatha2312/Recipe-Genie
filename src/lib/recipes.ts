@@ -85,6 +85,29 @@ export const mockRecipes: Recipe[] = [
     servings: '1',
     nutritionalInfo: 'Calories: ~400 kcal, Protein: 25g, Fat: 30g, Carbohydrates: 2g. An excellent source of protein and fat, perfect for a low-carb diet.'
   },
+  {
+    id: 'avocado-toast',
+    name: 'Avocado Toast',
+    image: 'avocado-toast',
+    description: 'A simple and popular breakfast item.',
+    ingredients: [
+      '1 ripe avocado',
+      '2 slices of bread, toasted',
+      '1/2 lemon, juiced',
+      'Salt and pepper to taste',
+      'Red pepper flakes (optional)',
+    ],
+    instructions: [
+      'Mash the avocado in a bowl.',
+      'Mix in lemon juice, salt, and pepper.',
+      'Spread the avocado mixture on the toasted bread.',
+      'Sprinkle with red pepper flakes if desired.',
+    ],
+    prepTime: '5 min',
+    cookTime: '2 min',
+    servings: '2',
+    nutritionalInfo: 'Calories: ~300 kcal, Protein: 8g, Fat: 20g, Carbohydrates: 25g.',
+  }
 ];
 
 export const getRecipeBySlug = (slug: string): Recipe | undefined => {

@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "carbonara",
+      "description": "A delicious plate of spaghetti carbonara",
+      "imageUrl": "https://images.unsplash.com/photo-1579631542720-3a87824fff86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcGFnaGV0dGklMjBjYXJib25hcmF8ZW58MHx8fHwxNzY0MTI2MTIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaghetti carbonara"
+    },
+    {
+      "id": "tuna-melt",
+      "description": "A gooey and delicious tuna melt sandwich",
+      "imageUrl": "https://picsum.photos/seed/tunamelt/600/400",
+      "imageHint": "tuna melt"
+    },
+    {
+      "id": "omelette",
+      "description": "A fluffy cheese omelette",
+      "imageUrl": "https://images.unsplash.com/photo-1759216278358-cd3d585b9116?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaGVlc2UlMjBvbWVsZXR0ZXxlbnwwfHx8fDE3NjQxNDg5MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cheese omelette"
+    },
+    {
+      "id": "avocado-toast",
+      "description": "Avocado toast with a sprinkle of chili flakes",
+      "imageUrl": "https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhdm9jYWRvJTIwdG9hc3R8ZW58MHx8fHwxNzY0MDk0NTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "avocado toast"
+    },
+    {
+      "id": "pasta-aglio-olio",
+      "description": "Simple and elegant pasta aglio e olio",
+      "imageUrl": "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXN0YSUyMGRpc2h8ZW58MHx8fHwxNzY0MTI1NzUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pasta dish"
+    },
+    {
+      "id": "hero",
+      "description": "A vibrant collection of fresh cooking ingredients on a wooden table",
+      "imageUrl": "https://images.unsplash.com/photo-1616898650177-33177143f8da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb29raW5nJTIwaW5ncmVkaWVudHN8ZW58MHx8fHwxNzY0MTA0NzAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooking ingredients"
+    },
+    {
+      "id": "empty",
+      "description": "An empty plate on a table",
+      "imageUrl": "https://images.unsplash.com/photo-1670938904389-5a7b7ac1394d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbXB0eSUyMHBsYXRlfGVufDB8fHx8MTc2NDE0ODkzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "empty plate"
+    }
+  ]
 }
